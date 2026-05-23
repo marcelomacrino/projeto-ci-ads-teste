@@ -2,7 +2,7 @@
 
 function somar(a, b) {
   // Implementação pendente
-  return null;
+  return a + b; // ALuno A
 }
 
 module.exports = { somar };
